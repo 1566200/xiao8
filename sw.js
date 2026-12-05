@@ -1,13 +1,12 @@
 /* Service Worker：离线可用 + 版本更新
    改版本号即可让手机端拉取新内容 */
-const VERSION = 'shiba-v1';
+const VERSION = 'shiba-v3';
 const CORE = [
   './',
   'index.html',
   'css/style.css',
   'js/app.js',
   'data/papers.js',
-  'data/points.js',
   'data/x4.js',
   'manifest.webmanifest',
   'assets/icon.svg',
